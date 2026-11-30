@@ -1,5 +1,7 @@
-Brand icons: Simple Icons, distributed through @iconify-json/simple-icons 1.2.84.
+Brand icons: Simple Icons, including official SVGs from simple-icons 16.39.0 and existing icons distributed through @iconify-json/simple-icons 1.2.84.
 Source: https://github.com/simple-icons/simple-icons
 Icon collection license: CC0-1.0, https://creativecommons.org/publicdomain/zero/1.0/
 Brand names and marks belong to their respective owners.
-Badge layout and labels are maintained in this repository.
+Custom initials are used only where no suitable brand mark is available. Badge layout and labels are maintained in this repository.
+Streamlink icon: copied from https://github.com/streamlink/streamlink/blob/master/icon.svg.
+Llama.cpp mark: adapted from https://github.com/ggml-org/llama.brand/blob/master/logo/svg/icon/icon-dark.svg; permitted for identifying the project under BRAND-USAGE.md.

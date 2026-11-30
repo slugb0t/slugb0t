@@ -1,6 +1,10 @@
 {
-  "description": "Curated tools used across research, desktop, web, and personal projects. Evidence supports use, not proficiency scores. New dependencies require review before becoming profile claims.",
+  "description": "Curated tools used across research, desktop, web, and personal projects. Public repository evidence confirms project use when available; self-reported tools remain reviewable without claiming proficiency.",
   "groups": [
+    {
+      "id": "local-ai",
+      "title": "Local AI"
+    },
     {
       "id": "interfaces",
       "title": "Web and desktop"
@@ -14,9 +18,18 @@
       "title": "Delivery and infrastructure"
     },
     {
+      "id": "networking",
+      "title": "Networking and systems"
+    },
+    {
       "id": "additional",
       "title": "Also used across projects",
-      "collapsed": true
+      "collapsed": true,
+      "sections": [
+        "Media",
+        "Docs and testing",
+        "Frameworks and runtimes"
+      ]
     }
   ],
   "sources": {
@@ -188,7 +201,7 @@
       "id": "pytorch",
       "label": "PyTorch",
       "icon": "pytorch",
-      "group": "data",
+      "group": "local-ai",
       "url": "https://pytorch.org/",
       "evidence": [
         {
@@ -201,7 +214,7 @@
       "id": "transformers",
       "label": "Transformers",
       "icon": "huggingface",
-      "group": "data",
+      "group": "local-ai",
       "url": "https://huggingface.co/docs/transformers/",
       "evidence": [
         {
@@ -291,7 +304,7 @@
     {
       "id": "kamal",
       "label": "Kamal",
-      "icon": null,
+      "icon": "kamal",
       "group": "delivery",
       "url": "https://kamal-deploy.org/",
       "evidence": [
@@ -312,7 +325,8 @@
           "source": "soda",
           "contains": "\"react\""
         }
-      ]
+      ],
+      "section": "Frameworks and runtimes"
     },
     {
       "id": "nodejs",
@@ -325,7 +339,8 @@
           "source": "codefair-container",
           "contains": "FROM node:"
         }
-      ]
+      ],
+      "section": "Frameworks and runtimes"
     },
     {
       "id": "fastapi",
@@ -338,7 +353,166 @@
           "source": "hermes-api",
           "contains": "fastapi"
         }
-      ]
+      ],
+      "section": "Frameworks and runtimes"
+    },
+    {
+      "id": "llama-cpp",
+      "label": "llama.cpp",
+      "icon": "llama-cpp",
+      "group": "local-ai",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "evidence": []
+    },
+    {
+      "id": "faster-whisper",
+      "label": "faster-whisper",
+      "icon": "faster-whisper",
+      "group": "local-ai",
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "evidence": []
+    },
+    {
+      "id": "ctranslate2",
+      "label": "CTranslate2",
+      "icon": "ctranslate2",
+      "group": "local-ai",
+      "url": "https://opennmt.net/CTranslate2/",
+      "evidence": []
+    },
+    {
+      "id": "mediapipe",
+      "label": "MediaPipe",
+      "icon": "mediapipe",
+      "group": "local-ai",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/guide",
+      "evidence": []
+    },
+    {
+      "id": "onnx-runtime",
+      "label": "ONNX Runtime",
+      "icon": "onnx-runtime",
+      "group": "local-ai",
+      "url": "https://onnxruntime.ai/",
+      "evidence": []
+    },
+    {
+      "id": "ffmpeg",
+      "label": "FFmpeg",
+      "icon": "ffmpeg",
+      "group": "additional",
+      "url": "https://ffmpeg.org/",
+      "evidence": [],
+      "section": "Media"
+    },
+    {
+      "id": "streamlink",
+      "label": "Streamlink",
+      "icon": "streamlink",
+      "group": "additional",
+      "url": "https://streamlink.github.io/",
+      "evidence": [],
+      "section": "Media"
+    },
+    {
+      "id": "sqlite",
+      "label": "SQLite",
+      "icon": "sqlite",
+      "group": "data",
+      "url": "https://sqlite.org/",
+      "evidence": []
+    },
+    {
+      "id": "proxmox",
+      "label": "Proxmox VE",
+      "icon": "proxmox",
+      "group": "networking",
+      "url": "https://www.proxmox.com/en/proxmox-virtual-environment/overview",
+      "evidence": []
+    },
+    {
+      "id": "tailscale",
+      "label": "Tailscale",
+      "icon": "tailscale",
+      "group": "networking",
+      "url": "https://tailscale.com/",
+      "evidence": []
+    },
+    {
+      "id": "nftables",
+      "label": "nftables",
+      "icon": "nftables",
+      "group": "networking",
+      "url": "https://netfilter.org/projects/nftables/",
+      "evidence": []
+    },
+    {
+      "id": "dns",
+      "label": "DNS",
+      "icon": "dns",
+      "group": "networking",
+      "url": "https://www.cloudflare.com/learning/dns/what-is-dns/",
+      "evidence": []
+    },
+    {
+      "id": "dhcp",
+      "label": "DHCP",
+      "icon": "dhcp",
+      "group": "networking",
+      "url": "https://www.cloudflare.com/learning/network-layer/what-is-dhcp/",
+      "evidence": []
+    },
+    {
+      "id": "subnet-routing",
+      "label": "Subnet routing",
+      "icon": "subnet-routing",
+      "group": "networking",
+      "url": "https://tailscale.com/kb/1019/subnets/",
+      "evidence": []
+    },
+    {
+      "id": "ssh",
+      "label": "SSH",
+      "icon": "ssh",
+      "group": "networking",
+      "url": "https://www.openssh.com/",
+      "evidence": []
+    },
+    {
+      "id": "vitepress",
+      "label": "VitePress",
+      "icon": "vitepress",
+      "group": "additional",
+      "url": "https://vitepress.dev/",
+      "evidence": [],
+      "section": "Docs and testing"
+    },
+    {
+      "id": "mermaid",
+      "label": "Mermaid",
+      "icon": "mermaid",
+      "group": "additional",
+      "url": "https://mermaid.js.org/",
+      "evidence": [],
+      "section": "Docs and testing"
+    },
+    {
+      "id": "pnpm",
+      "label": "pnpm",
+      "icon": "pnpm",
+      "group": "additional",
+      "url": "https://pnpm.io/",
+      "evidence": [],
+      "section": "Docs and testing"
+    },
+    {
+      "id": "vitest",
+      "label": "Vitest",
+      "icon": "vitest",
+      "group": "additional",
+      "url": "https://vitest.dev/",
+      "evidence": [],
+      "section": "Docs and testing"
     }
   ]
 }

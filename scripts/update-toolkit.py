@@ -30,8 +30,8 @@ def load_config():
     for tool in config['tools']:
         if not re.fullmatch(r'[a-z0-9-]+', tool['id']) or tool['group'] not in groups:
             raise ValueError('Invalid tool ID or group.')
-        if not tool['url'].startswith('https://') or not tool['evidence']:
-            raise ValueError('Each tool needs an HTTPS link and evidence.')
+        if not tool['url'].startswith('https://'):
+            raise ValueError('Each tool needs an HTTPS link.')
         for item in tool['evidence']:
             if item['source'] not in config['sources'] or not item['contains']:
                 raise ValueError('Invalid evidence source.')
@@ -63,11 +63,19 @@ def readme_block(config):
             lines += ['<details>', f'<summary>{group["title"]}</summary>', '']
         else:
             lines += [f'**{group["title"]}**', '']
-        lines.append('<p>')
-        for tool in config['tools']:
-            if tool['group'] == group['id']:
-                lines.append(f'  <a href="{tool["url"]}"><img src="./assets/toolkit/{tool["id"]}.svg" alt="{escape(tool["label"])}" height="36"></a>')
-        lines += ['</p>', '']
+        if group.get('sections'):
+            for section in group['sections']:
+                lines += [f'**{section}**', '', '<p>']
+                for tool in config['tools']:
+                    if tool['group'] == group['id'] and tool.get('section') == section:
+                        lines.append(f'  <a href="{tool["url"]}"><img src="./assets/toolkit/{tool["id"]}.svg" alt="{escape(tool["label"])}" height="36"></a>')
+                lines += ['</p>', '']
+        else:
+            lines.append('<p>')
+            for tool in config['tools']:
+                if tool['group'] == group['id']:
+                    lines.append(f'  <a href="{tool["url"]}"><img src="./assets/toolkit/{tool["id"]}.svg" alt="{escape(tool["label"])}" height="36"></a>')
+            lines += ['</p>', '']
         if group.get('collapsed'):
             lines += ['</details>', '']
     return '\n'.join(lines) + END
