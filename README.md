@@ -25,6 +25,15 @@ My work spans GitHub automation, metadata extraction and validation, and web and
 
 <!-- toolkit:start -->
 
+**Local AI and media**
+
+<p>
+  <a href="https://pytorch.org/"><img src="./assets/toolkit/pytorch.svg" alt="PyTorch" height="36"></a>
+  <a href="https://huggingface.co/docs/transformers/"><img src="./assets/toolkit/transformers.svg" alt="Transformers" height="36"></a>
+</p>
+
+[llama.cpp](https://github.com/ggml-org/llama.cpp) | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | [CTranslate2](https://opennmt.net/CTranslate2/) | [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/guide) | [ONNX Runtime](https://onnxruntime.ai/) | [FFmpeg](https://ffmpeg.org/) | [Streamlink](https://streamlink.github.io/) | [SQLite](https://sqlite.org/)
+
 **Web and desktop**
 
 <p>
@@ -43,8 +52,6 @@ My work spans GitHub automation, metadata extraction and validation, and web and
   <a href="https://flask.palletsprojects.com/"><img src="./assets/toolkit/flask.svg" alt="Flask" height="36"></a>
   <a href="https://www.postgresql.org/"><img src="./assets/toolkit/postgresql.svg" alt="PostgreSQL" height="36"></a>
   <a href="https://www.prisma.io/"><img src="./assets/toolkit/prisma.svg" alt="Prisma" height="36"></a>
-  <a href="https://pytorch.org/"><img src="./assets/toolkit/pytorch.svg" alt="PyTorch" height="36"></a>
-  <a href="https://huggingface.co/docs/transformers/"><img src="./assets/toolkit/transformers.svg" alt="Transformers" height="36"></a>
 </p>
 
 **Delivery and infrastructure**
@@ -59,6 +66,10 @@ My work spans GitHub automation, metadata extraction and validation, and web and
   <a href="https://kamal-deploy.org/"><img src="./assets/toolkit/kamal.svg" alt="Kamal" height="36"></a>
 </p>
 
+**Networking and systems**
+
+[Proxmox VE](https://www.proxmox.com/en/proxmox-virtual-environment/overview) | [Tailscale](https://tailscale.com/) | [nftables](https://netfilter.org/projects/nftables/) | DNS | DHCP | subnet routing | SSH
+
 <details>
 <summary>Also used across projects</summary>
 
@@ -67,8 +78,6 @@ My work spans GitHub automation, metadata extraction and validation, and web and
   <a href="https://nodejs.org/"><img src="./assets/toolkit/nodejs.svg" alt="Node.js" height="36"></a>
   <a href="https://fastapi.tiangolo.com/"><img src="./assets/toolkit/fastapi.svg" alt="FastAPI" height="36"></a>
 </p>
-
-**Media and local AI:** [FFmpeg](https://ffmpeg.org/) | [Streamlink](https://streamlink.github.io/) | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | [CTranslate2](https://opennmt.net/CTranslate2/) | [llama.cpp](https://github.com/ggml-org/llama.cpp) | [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/guide) | [ONNX Runtime](https://onnxruntime.ai/) | [SQLite](https://sqlite.org/)
 
 **Docs and testing:** [VitePress](https://vitepress.dev/) | [Mermaid](https://mermaid.js.org/) | [pnpm](https://pnpm.io/) | [Vitest](https://vitest.dev/)
 
