@@ -19,14 +19,7 @@ My work spans GitHub automation, metadata extraction and validation, and web and
 - **[Posters.science](https://posters.science) + [poster2json](https://github.com/fairdataihub/poster2json)** - I work on scientific poster publishing and Python pipelines for structured metadata extraction and schema validation. [Platform source](https://github.com/fairdataihub/posters-science)
 - **[SODA for SPARC](https://github.com/fairdataihub/SODA-for-SPARC) | Contributor and JOSS co-author** - I contributed to a desktop application that helps researchers organize, curate, and share biomedical datasets. [Paper](https://doi.org/10.21105/joss.06140)
 - **[whispercpp-extras](https://github.com/slugb0t/whispercpp-extras) | Personal project** - Local dictation and transcription tools built around whisper.cpp, with live word correction and a desktop overlay.
-- **[stream-clips](https://github.com/slugb0t/stream-clips) | Personal project** - An open-source, self-hosted Twitch highlight pipeline that turns chat reactions into captioned vertical clips, with local models, desktop and mobile review, and optional Instagram and Facebook Reels publishing. [Documentation](https://github.com/slugb0t/stream-clip-docs)
-<a href="https://github.com/slugb0t/stream-clips">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/slugb0t/stream-clips/main/media/stream-clips-overview.png">
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/slugb0t/stream-clips/main/media/stream-clips-tour-mobile.gif">
-    <img src="https://raw.githubusercontent.com/slugb0t/stream-clips/main/media/stream-clips-tour.gif" alt="Desktop tour of stream-clips Today, Posts, and Results. Mobile visitors see the mobile tour." />
-  </picture>
-</a>
+- **[stream-clips](https://github.com/slugb0t/stream-clips) | Personal project** - An open-source, self-hosted Twitch highlight pipeline that turns chat reactions into captioned vertical clips, with local models, desktop and mobile review, and optional Instagram and Facebook Reels publishing. [Learn more](https://streamclips.slugb0t.work/)
 
 ## Tools I work with
 
@@ -74,6 +67,10 @@ My work spans GitHub automation, metadata extraction and validation, and web and
   <a href="https://nodejs.org/"><img src="./assets/toolkit/nodejs.svg" alt="Node.js" height="36"></a>
   <a href="https://fastapi.tiangolo.com/"><img src="./assets/toolkit/fastapi.svg" alt="FastAPI" height="36"></a>
 </p>
+
+**Media and local AI:** [FFmpeg](https://ffmpeg.org/) | [Streamlink](https://streamlink.github.io/) | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | [CTranslate2](https://opennmt.net/CTranslate2/) | [llama.cpp](https://github.com/ggml-org/llama.cpp) | [MediaPipe](https://ai.google.dev/edge/mediapipe/solutions/guide) | [ONNX Runtime](https://onnxruntime.ai/) | [SQLite](https://sqlite.org/)
+
+**Docs and testing:** [VitePress](https://vitepress.dev/) | [Mermaid](https://mermaid.js.org/) | [pnpm](https://pnpm.io/) | [Vitest](https://vitest.dev/)
 
 </details>
 <!-- toolkit:end -->
