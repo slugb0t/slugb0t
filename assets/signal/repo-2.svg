@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="118" viewBox="0 0 256 118" role="img" aria-label="slugb0t/whispercpp-extras, 82 commits">
+<style>
+text { font-family: 'Segoe UI',-apple-system,BlinkMacSystemFont,'Noto Sans',Helvetica,Arial,sans-serif; }
+.b { font-size: 14px; font-weight: 600; fill: #f1e9dc; }
+.s { font-size: 11px; fill: #a5a3b8; }
+.n { font: 600 15px ui-monospace,SFMono-Regular,'Cascadia Mono',Consolas,'Liberation Mono',monospace; fill: #f1e9dc; }
+@media (prefers-reduced-motion: no-preference) {
+.in { animation: in .6s ease-out 320ms backwards; }
+.run { animation: run 10s ease-in-out 2000ms infinite backwards; }
+.grow { transform-box: fill-box; transform-origin: left; animation: grow .9s cubic-bezier(.2,.7,.2,1) 520ms backwards; }
+.bar { transform-box: fill-box; transform-origin: bottom; animation: up .6s cubic-bezier(.2,.7,.2,1) backwards; }
+.beat { animation: up .6s cubic-bezier(.2,.7,.2,1) backwards, beat 10s ease-in-out infinite; }
+@keyframes in { from { opacity: 0; transform: translateY(6px); } }
+@keyframes run { from { stroke-dashoffset: 16; } 30%, to { stroke-dashoffset: -100; } }
+@keyframes grow { from { transform: scaleX(0); } }
+@keyframes up { from { transform: scaleY(0); } }
+@keyframes beat { 0%, 7%, 100% { transform: scaleY(1); } 3.5% { transform: scaleY(1.15); } }
+}
+</style>
+<rect x=".75" y=".75" width="254.5" height="116.5" rx="6" fill="#1b2133" stroke="#45455f"/>
+<rect x=".75" y=".75" width="254.5" height="116.5" rx="6" fill="none" stroke="#a79bd6" stroke-width="1.5" pathLength="100" stroke-dasharray="14 102" stroke-dashoffset="16" class="run"/>
+<g class="in"><text x="16" y="25" class="s">slugb0t</text><text x="240" y="25" class="s" text-anchor="end">82 commits</text><text x="16" y="45" class="b">whispercpp-extras</text></g><rect x="16.0" y="100.0" width="13.5" height="2.0" fill="#45455f" class="bar" style="animation-delay:600ms"/><rect x="33.5" y="100.0" width="13.5" height="2.0" fill="#45455f" class="bar" style="animation-delay:635ms"/><rect x="51.1" y="100.0" width="13.5" height="2.0" fill="#45455f" class="bar" style="animation-delay:670ms"/><rect x="68.6" y="100.0" width="13.5" height="2.0" fill="#45455f" class="bar" style="animation-delay:705ms"/><rect x="86.2" y="100.0" width="13.5" height="2.0" fill="#45455f" class="bar" style="animation-delay:740ms"/><rect x="103.7" y="100.0" width="13.5" height="2.0" fill="#45455f" class="bar" style="animation-delay:775ms"/><rect x="121.2" y="100.0" width="13.5" height="2.0" fill="#45455f" class="bar" style="animation-delay:810ms"/><rect x="138.8" y="79.3" width="13.5" height="22.7" fill="#a79bd6" class="bar beat" style="animation-delay:845ms,3930ms"/><rect x="156.3" y="78.2" width="13.5" height="23.8" fill="#a79bd6" class="bar beat" style="animation-delay:880ms,4020ms"/><rect x="173.8" y="100.0" width="13.5" height="2.0" fill="#45455f" class="bar" style="animation-delay:915ms"/><rect x="191.4" y="100.0" width="13.5" height="2.0" fill="#45455f" class="bar" style="animation-delay:950ms"/><rect x="208.9" y="68.0" width="13.5" height="34.0" fill="#a79bd6" class="bar beat" style="animation-delay:985ms,4290ms"/><rect x="226.5" y="89.5" width="13.5" height="12.5" fill="#e6b899" class="bar beat" style="animation-delay:1020ms,4380ms"/>
+</svg>

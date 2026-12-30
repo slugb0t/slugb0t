@@ -56,6 +56,19 @@ def badge(tool):
     )
 
 
+def light(svg):
+    """The same badge in daylight colors, for GitHub's light theme."""
+    for dark, day in (('#1b2133', '#faf8fe'), ('#45455f', '#cbc3e0'), ('#efe7d8', '#211c36'), ('#bdb5db', '#6a59a8')):
+        svg = svg.replace(dark, day)
+    return svg
+
+
+def image(tool):
+    path = f'./assets/toolkit/{tool["id"]}'
+    return (f'<picture><source media="(prefers-color-scheme: light)" srcset="{path}-light.svg">'
+            f'<img src="{path}.svg" alt="{escape(tool["label"])}" height="36"></picture>')
+
+
 def readme_block(config):
     lines = [START, '']
     for group in config['groups']:
@@ -68,13 +81,13 @@ def readme_block(config):
                 lines += [f'**{section}**', '', '<p>']
                 for tool in config['tools']:
                     if tool['group'] == group['id'] and tool.get('section') == section:
-                        lines.append(f'  <a href="{tool["url"]}"><img src="./assets/toolkit/{tool["id"]}.svg" alt="{escape(tool["label"])}" height="36"></a>')
+                        lines.append(f'  <a href="{tool["url"]}">{image(tool)}</a>')
                 lines += ['</p>', '']
         else:
             lines.append('<p>')
             for tool in config['tools']:
                 if tool['group'] == group['id']:
-                    lines.append(f'  <a href="{tool["url"]}"><img src="./assets/toolkit/{tool["id"]}.svg" alt="{escape(tool["label"])}" height="36"></a>')
+                    lines.append(f'  <a href="{tool["url"]}">{image(tool)}</a>')
             lines += ['</p>', '']
         if group.get('collapsed'):
             lines += ['</details>', '']
@@ -83,6 +96,7 @@ def readme_block(config):
 
 def build(config, check):
     outputs = {ROOT / f'assets/toolkit/{tool["id"]}.svg': badge(tool) for tool in config['tools']}
+    outputs |= {ROOT / f'assets/toolkit/{tool["id"]}-light.svg': light(badge(tool)) for tool in config['tools']}
     readme = ROOT / 'README.md'
     original = readme.read_text(encoding='utf-8')
     if original.count(START) != 1 or original.count(END) != 1:

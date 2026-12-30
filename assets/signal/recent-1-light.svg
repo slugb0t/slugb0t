@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="62" viewBox="0 0 840 62" role="img" aria-label="Merged Show the Recorder with pictures and give it its own page">
+<style>
+text { font-family: 'Segoe UI',-apple-system,BlinkMacSystemFont,'Noto Sans',Helvetica,Arial,sans-serif; }
+.b { font-size: 14px; font-weight: 600; fill: #211c36; }
+.s { font-size: 11.5px; fill: #5f5a75; }
+.n { font: 12px ui-monospace,SFMono-Regular,'Cascadia Mono',Consolas,'Liberation Mono',monospace; fill: #211c36; }
+@media (prefers-reduced-motion: no-preference) {
+.pulse, .block { transform-box: fill-box; transform-origin: center; }
+.in { animation: in .6s ease-out 200ms backwards; }
+.draw { animation: draw 1.2s ease-out 500ms backwards; }
+.block { animation: pop .35s ease-out backwards; }
+.pulse { animation: pulse 2.6s ease-out 1.5s infinite backwards; }
+.run { animation: run 10s ease-in-out 2000ms infinite backwards; }
+@keyframes in { from { opacity: 0; transform: translateX(-8px); } }
+@keyframes draw { from { stroke-dasharray: 0 60; } to { stroke-dasharray: 60 0; } }
+@keyframes pop { from { opacity: 0; transform: scale(.3); } }
+@keyframes pulse { from { opacity: .8; transform: scale(1); } 70%, to { opacity: 0; transform: scale(1.5); } }
+@keyframes run { from { stroke-dashoffset: 16; } 30%, to { stroke-dashoffset: -100; } }
+}
+</style>
+<rect x=".75" y=".75" width="838.5" height="60.5" rx="6" fill="#faf8fe" stroke="#cbc3e0"/>
+<rect x=".75" y=".75" width="838.5" height="60.5" rx="6" fill="none" stroke="#c2662f" stroke-width="1.5" pathLength="100" stroke-dasharray="14 102" stroke-dashoffset="16" class="run"/>
+<circle cx="34" cy="31.0" r="16" fill="none" stroke="#c2662f" class="pulse"/><circle cx="34" cy="31.0" r="16" fill="#f5f2fb" stroke="#c2662f"/>
+<g transform="translate(26 23.0)" fill="none" stroke="#c2662f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="draw"><circle cx="4" cy="3" r="2"/><circle cx="4" cy="13" r="2"/><circle cx="12" cy="9" r="2"/><path d="M4 5v6M4 5c0 3 3 4 6 4"/></g>
+<g class="in"><text x="66" y="27" class="b">Show the Recorder with pictures and give it its own page</text><text x="822" y="27" class="n" text-anchor="end">+67 -11</text><rect x="724" y="37" width="8" height="8" fill="#7d6cba" class="block" style="animation-delay:700ms"/><rect x="734" y="37" width="8" height="8" fill="#7d6cba" class="block" style="animation-delay:750ms"/><rect x="744" y="37" width="8" height="8" fill="#7d6cba" class="block" style="animation-delay:800ms"/><rect x="754" y="37" width="8" height="8" fill="#7d6cba" class="block" style="animation-delay:850ms"/><rect x="764" y="37" width="8" height="8" fill="#7d6cba" class="block" style="animation-delay:900ms"/><rect x="774" y="37" width="8" height="8" fill="#7d6cba" class="block" style="animation-delay:950ms"/><rect x="784" y="37" width="8" height="8" fill="#7d6cba" class="block" style="animation-delay:1000ms"/><rect x="794" y="37" width="8" height="8" fill="#7d6cba" class="block" style="animation-delay:1050ms"/><rect x="804" y="37" width="8" height="8" fill="#7d6cba" class="block" style="animation-delay:1100ms"/><rect x="814" y="37" width="8" height="8" fill="#cbc3e0" class="block" style="animation-delay:1150ms"/><text x="66" y="46" class="s">Merged today  /  slugb0t/whispercpp-extras #11</text></g>
+</svg>
