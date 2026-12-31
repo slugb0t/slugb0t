@@ -15,7 +15,7 @@ text { font-family: 'Segoe UI',-apple-system,BlinkMacSystemFont,'Noto Sans',Helv
 <rect x=".75" y=".75" width="254.5" height="122.5" rx="6" fill="#faf8fe" stroke="#cbc3e0"/>
 <rect x=".75" y=".75" width="254.5" height="122.5" rx="6" fill="none" stroke="#7d6cba" stroke-width="1.5" pathLength="100" stroke-dasharray="14 102" stroke-dashoffset="16" class="run"/>
 <g class="in"><text x="16" y="25" class="s">hermes-labs-ai</text>
-<text x="240" y="25" class="s" text-anchor="end">6 days ago</text>
+<text x="240" y="25" class="s" text-anchor="end">7 days ago</text>
 <text x="16" y="45" class="b">little-canary</text>
 <text x="16" y="66" class="m">Local prompt injection screening for AI</text><text x="16" y="83" class="m">agents. Run a separate model with Oll…</text><rect x="16" y="100" width="8" height="8" fill="#3572A5"/><text x="31" y="108" class="s">Python  /  49 stars</text></g>
 </svg>
